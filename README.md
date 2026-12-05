@@ -8,7 +8,7 @@ Build software with agents and automate processes with AI, starting from a clear
 
 ## Context
 
-- AI developer based in Brasília, Brazil
+- Forward Deployed Engineer based in Brasília, Brazil
 - Software Engineering student at UCB
 - Almost two years at the Apple Developer Academy | UCB, shipping native apps to the App Store
 - Swift Student Challenge 2026 Winner
